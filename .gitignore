@@ -1,0 +1,21 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+backend/medisync.db
+backend/medisync.db-*
+backend/*.corrupt-*
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Logs and local server state
+*.log
+*.pid
+
+# Env
+.env
+.env.local
+.env.*
+!.env.example

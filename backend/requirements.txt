@@ -1,0 +1,7 @@
+# Pinned for reproducible demos. pydantic 2.10.6 is required for the
+# OpenAPI schema to render on Python 3.9 (2.11 raises on the app's Union types).
+fastapi==0.115.14
+uvicorn==0.34.3
+SQLAlchemy==2.0.59
+pydantic==2.10.6
+httpx==0.28.1
